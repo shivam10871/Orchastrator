@@ -1,0 +1,17 @@
+{
+  "ENV": "test",
+  "AWS_REGION": "us-east-1",
+  "DYNAMODB_TABLE": "RhinoInstanceStatusQa",
+  "LOG_BUCKET": "rhinocomputebucket-us-qa",
+  "GH_SCRIPT_BUCKET": "genic-gh-scripts",
+  "GH_SCRIPT_PREFIX": "te-test/",
+  "GH_SCRIPT_KEY": "te-test.gh",
+  "POST_LAMBDA_URL": "https://2dq3lmpc07.execute-api.us-east-1.amazonaws.com/qa/terminate-instance-te-us-qa",
+  "USER_DATA_PATH": "C:\\GenicSystems\\user_data.json",
+  "LOG_DIR": "C:\\GenicSystems\\logs",
+  "OUTPUT_FILES_DIR" : "C:\\GenicSystems\\outputFiles",
+  "DOWNLOAD_DIR" : "C:\\GenicSystems\\algorithm_test",
+  "SCRIPTS_DIR": "C:\\GenicSystems",
+  "PPTX_DIR": "C:\\GenicSystems",
+  "PPTX_TEMPLATE": "te-test-report.pptx"
+}
